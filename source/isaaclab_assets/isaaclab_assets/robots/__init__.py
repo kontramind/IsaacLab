@@ -14,6 +14,8 @@ from .ant import *
 from .anymal import *
 from .cart_double_pendulum import *
 from .cartpole import *
+from .crane_custom import *
+from .crane_two_boom_custom import CRANE_TWO_BOOM_CUSTOM_CFG, CraneTwoBoomCustomCfg
 from .cassie import *
 from .fourier import *
 from .franka import *
